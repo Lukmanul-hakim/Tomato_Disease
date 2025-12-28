@@ -1,0 +1,91 @@
+{
+  "Bacterial_spot": {
+    "name": "Bacterial Spot",
+    "cause": "Bakteri Xanthomonas spp.",
+    "symptoms": "Bercak kecil berwarna gelap pada daun dan buah, sering dikelilingi halo kuning.",
+    "impact": "Menurunkan kualitas dan kuantitas hasil panen.",
+    "treatment": "Gunakan bakterisida berbahan tembaga dan buang bagian tanaman yang terinfeksi.",
+    "prevention": "Gunakan benih sehat, hindari penyiraman berlebihan, dan lakukan rotasi tanaman."
+  },
+
+  "Early_blight": {
+    "name": "Early Blight",
+    "cause": "Jamur Alternaria solani.",
+    "symptoms": "Bercak coklat berbentuk konsentris pada daun tua.",
+    "impact": "Daun mengering dan rontok, menghambat fotosintesis.",
+    "treatment": "Aplikasikan fungisida dan pangkas daun yang terinfeksi.",
+    "prevention": "Rotasi tanaman dan jaga kebersihan lahan."
+  },
+
+  "Late_blight": {
+    "name": "Late Blight",
+    "cause": "Jamur Phytophthora infestans.",
+    "symptoms": "Bercak besar berwarna coklat kehitaman, menyebar cepat.",
+    "impact": "Dapat menyebabkan gagal panen.",
+    "treatment": "Gunakan fungisida sistemik dan musnahkan tanaman terinfeksi.",
+    "prevention": "Pantau kelembaban dan gunakan varietas tahan penyakit."
+  },
+
+  "Leaf_Mold": {
+    "name": "Leaf Mold",
+    "cause": "Jamur Passalora fulva.",
+    "symptoms": "Bercak kuning pada permukaan atas daun dan lapisan abu-abu di bawah daun.",
+    "impact": "Menurunkan efisiensi fotosintesis.",
+    "treatment": "Gunakan fungisida dan tingkatkan sirkulasi udara.",
+    "prevention": "Kurangi kelembaban dan jarak tanam yang cukup."
+  },
+
+  "Septoria_leaf_spot": {
+    "name": "Septoria Leaf Spot",
+    "cause": "Jamur Septoria lycopersici.",
+    "symptoms": "Bercak kecil abu-abu dengan tepi gelap pada daun.",
+    "impact": "Daun gugur lebih cepat.",
+    "treatment": "Aplikasikan fungisida secara rutin.",
+    "prevention": "Buang sisa tanaman terinfeksi dan lakukan rotasi tanaman."
+  },
+
+  "Spider_mites": {
+    "name": "Spider Mites",
+    "cause": "Serangan tungau Tetranychus urticae.",
+    "symptoms": "Daun berbintik kuning dan terdapat jaring halus.",
+    "impact": "Daun mengering dan rontok.",
+    "treatment": "Gunakan akarisida dan semprot air secara berkala.",
+    "prevention": "Jaga kelembaban dan kontrol populasi hama."
+  },
+
+  "Target_Spot": {
+    "name": "Target Spot",
+    "cause": "Jamur Corynespora cassiicola.",
+    "symptoms": "Bercak melingkar dengan pusat gelap pada daun.",
+    "impact": "Mengurangi luas daun efektif.",
+    "treatment": "Aplikasikan fungisida sesuai dosis.",
+    "prevention": "Jaga kebersihan lahan dan rotasi tanaman."
+  },
+
+  "Tomato_Yellow_Leaf_Curl_Virus": {
+    "name": "Tomato Yellow Leaf Curl Virus",
+    "cause": "Virus yang ditularkan oleh kutu kebul.",
+    "symptoms": "Daun menguning, menggulung, dan pertumbuhan terhambat.",
+    "impact": "Penurunan hasil panen secara signifikan.",
+    "treatment": "Tidak ada obat; cabut tanaman terinfeksi.",
+    "prevention": "Kendalikan vektor kutu kebul dan gunakan varietas tahan."
+  },
+
+  "Tomato_mosaic_virus": {
+    "name": "Tomato Mosaic Virus",
+    "cause": "Virus ToMV.",
+    "symptoms": "Pola mosaik hijau-kuning pada daun.",
+    "impact": "Pertumbuhan tanaman terganggu.",
+    "treatment": "Tidak ada pengobatan spesifik.",
+    "prevention": "Gunakan benih sehat dan sanitasi alat."
+  },
+
+  "Healthy": {
+    "name": "Healthy Plant",
+    "cause": "Tidak terdeteksi penyakit.",
+    "symptoms": "Daun hijau segar tanpa bercak.",
+    "impact": "Tanaman tumbuh optimal.",
+    "treatment": "Tidak diperlukan tindakan.",
+    "prevention": "Pertahankan perawatan tanaman yang baik."
+  }
+}
